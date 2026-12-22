@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.0")
+            .exact("15.20.1")
         ),
         .package(
             url: "https://github.com/Tapjoy/swift-packages.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPTapjoyAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Tapjoy/releases/download/15.20.0/TPTapjoyAdapter-15.20.0.xcframework.zip",
-            checksum: "0135aa01a6e6048d022b40e8d8817d12d7f06c875fb082e38acf22977fd5e62e"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Tapjoy/releases/download/15.20.1/TPTapjoyAdapter-15.20.1.xcframework.zip",
+            checksum: "27d56bcefacaac8794999717318786a005594311cda19fcc3cd537ae327a525f"
         ),
     ]
 )
